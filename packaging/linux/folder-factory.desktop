@@ -1,0 +1,22 @@
+[Desktop Entry]
+Type=Application
+Name=Folder Factory
+GenericName=Folder Creator
+Comment=Create whole folder trees from simple line lists
+Comment[de]=Ganze Ordnerbäume aus einfachen Zeilenlisten erstellen
+Comment[fr]=Créer des arborescences complètes à partir de simples listes
+Comment[es]=Crear árboles de carpetas completos a partir de listas sencillas
+Comment[pt]=Criar árvores de pastas completas a partir de listas simples
+Comment[ru]=Создание целых деревьев папок из простых списков
+Comment[zh_CN]=用简单的列表创建完整的文件夹结构
+Comment[hi]=साधारण सूचियों से पूरी फ़ोल्डर संरचना बनाएँ
+Comment[ar]=إنشاء بنية مجلدات كاملة من قوائم بسيطة
+Comment[bn]=সাধারণ তালিকা থেকে সম্পূর্ণ ফোল্ডার কাঠামো তৈরি করুন
+Comment[ur]=سادہ فہرستوں سے فولڈرز کا پورا ڈھانچہ بنائیں
+Exec=folder-factory %F
+Icon=folder-factory
+Terminal=false
+Categories=Utility;
+Keywords=folder;directory;create;tree;list;batch;
+StartupNotify=true
+StartupWMClass=app-folderfactory-Main

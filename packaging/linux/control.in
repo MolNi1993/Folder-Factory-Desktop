@@ -1,0 +1,15 @@
+Package: folder-factory
+Version: @VERSION@
+Architecture: amd64
+Section: utils
+Priority: optional
+Installed-Size: @SIZE@
+Maintainer: Folder Factory authors <noreply@users.noreply.github.com>
+Depends: libc6 (>= 2.17), libx11-6, libxext6, libxi6, libxrender1, libxtst6, libfontconfig1, zlib1g
+Recommends: libgtk-3-0t64 | libgtk-3-0, xdg-utils, libnotify-bin, dbus-bin | dbus
+Description: creates whole folder trees from simple line lists
+ Folder Factory turns lists into folders: one line becomes one folder, up to
+ five levels deep. Names can be typed or imported from TXT, DOCX, PDF and
+ Samsung Notes files. Existing folders are completed, never overwritten.
+ .
+ The program works offline and brings its own Java runtime.
